@@ -1,0 +1,6 @@
+{
+  "name": "Chaloo Engineering Reference Book",
+  "description": "Interactive technical reference book and complete line-by-line documentation for the Chaloo Car Journey Booking Spring Boot repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
